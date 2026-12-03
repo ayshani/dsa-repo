@@ -71,6 +71,7 @@ public class SortItemsByGroupsRespectingDependencies {
 
         for(int cur =0; cur<n;cur++){
             for(int prev : beforeItems.get(cur)){
+
                 // Each (prev -> curr) represents an edge in the item graph.
                 itemGraph.get(prev).add(cur);
                 itemIndegree[cur]++;
