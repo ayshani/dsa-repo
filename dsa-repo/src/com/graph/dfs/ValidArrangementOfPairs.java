@@ -40,6 +40,7 @@ public class ValidArrangementOfPairs {
     Map<Integer,Integer> degreeDiff;
     int index;
     public int[][] validArrangement(int[][] pairs) {
+
         adjMap = new HashMap<>();
         degreeDiff = new HashMap<>();
 
