@@ -64,6 +64,7 @@ public class MinimumAverageDifference {
         System.out.println(new MinimumAverageDifference().minimumAverageDifference(nums));
     }
     public int minimumAverageDifference(int[] nums) {
+
         int n = nums.length;
         int ans = -1;
         int minAverageDifference = Integer.MAX_VALUE;
@@ -81,6 +82,7 @@ public class MinimumAverageDifference {
             long leftPartAverage = currentPrefixSum/(i+1);
             // Calculate average of right part of array, index i+1 to n-1.
             long rightPartAverage = (totalSum - currentPrefixSum);
+
             // If right part have 0 elements, then we don't divide by 0.
             if(i!=n-1){
                 rightPartAverage/=(n-i-1);
