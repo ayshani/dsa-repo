@@ -52,6 +52,7 @@ public class FindAllGroupsOfFarmland {
                 }
             }
         }
+
         return result.toArray(new int[result.size()][]);
     }
 
