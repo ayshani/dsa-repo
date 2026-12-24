@@ -53,6 +53,7 @@ public class BulbSwitcher {
     public int bulbSwitchBinarySearch(int n){
         long low =0, high = n;
         long result =0;
+
         while(low<=high){
             long mid = low +(high-low)/2;
 
