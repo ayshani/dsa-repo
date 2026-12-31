@@ -67,6 +67,7 @@ public class FindCenterOfStarGraph {
     SC: o(1)
      */
     public int findCenterV2(int[][] edges) {
+
         int[] first = edges[0], sec = edges[1];
         return (first[0]== sec[0] || first[0] == sec[1]) ? first[0] : first[1];
     }
